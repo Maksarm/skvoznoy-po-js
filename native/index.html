@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <link rel="stylesheet" href="style.css">
+  <title>Авторизация</title>
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header>
+    <h1>ООО «Сикс-севен»</h1>
+  </header>
+
+  <main>
+    <section class="login-card">
+      <h2>Вход в аккаунт</h2>
+
+      <!-- Соцсети -->
+      <div class="social-buttons">
+        <button type="button">VK</button>
+        <button type="button">Telegram</button>
+      </div>
+
+      <!-- Форма -->
+      <form id="loginForm" novalidate>
+
+        <div>
+          <label for="loginInput">Логин или e-mail</label>
+          <input type="email" id="loginInput" name="login" autocomplete="username" required minlength="3" />
+        </div>
+
+        <div>
+          <label for="passwordInput">Пароль</label>
+          <input type="password" id="passwordInput" name="password" autocomplete="current-password" required minlength="8" />
+        </div>
+
+        <div>
+          <input type="checkbox" id="rememberMe" name="remember" />
+          <label for="rememberMe">Сохранять сессию</label>
+        </div>
+
+        <button type="submit" id="submitBtn">Войти</button>
+
+        <p id="formMessage" role="status" aria-live="polite"></p>
+
+      </form>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer>
+    <p>ООО «Сикс-севен»</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
